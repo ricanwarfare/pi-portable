@@ -1,7 +1,7 @@
 {
-  "version": "1.4.0",
-  "url": "https://github.com/earendil-works/pi/releases/download/v1.4.0/pi-windows-x64.zip",
-  "sha256": "0f7256ea8bdac3af20012b94fdc1252a31cc6dc0d2f9b9eb539555d22e3e321b",
+  "version": "1.8.0",
+  "url": "https://github.com/earendil-works/pi/releases/download/v1.8.0/pi-windows-x64.zip",
+  "sha256": "0281e77aa0f6f0c7d7dbdc06dd1506595641fc33668bade8ab5e319d686ed879",
   "tools": [
     {
       "name": "rg",
@@ -15,8 +15,8 @@
     }
   ],
   "release": {
-    "id": 420119608,
-    "url": "https://github.com/earendil-works/pi/releases/tag/v1.4.0",
-    "publishedAt": "2026-10-21T22:49:48Z"
+    "id": 467697509,
+    "url": "https://github.com/earendil-works/pi/releases/tag/v1.8.0",
+    "publishedAt": "2026-12-03T12:41:14Z"
   }
 }
